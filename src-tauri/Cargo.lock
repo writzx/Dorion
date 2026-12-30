@@ -3246,7 +3246,7 @@ checksum = "02b614978e47ce529faee66579f2b2fe19c94aa96d910a6a9a8043b2b02d8175"
 [[package]]
 name = "livesplit-hotkey"
 version = "0.8.0"
-source = "git+https://github.com/SpikeHD/livesplit-core.git?branch=feat%2Fpress-and-release#f47830a666be6fa861fad0eedc631025a802a90b"
+source = "git+https://github.com/writzx/livesplit-core.git?branch=fix%2Fevdev-hotplug#385b5ff88098623dbf59d8c20df6a46327c8dac3"
 dependencies = [
  "bitflags 2.13.2",
  "cfg-if",
